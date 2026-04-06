@@ -1,41 +1,46 @@
-# Agent VP Live Package, Gemini Free Tier Version
+# Agent VP Premium
 
-This package switches your app from Anthropic to the Gemini API so you can run it on a free API key from Google AI Studio.
+This version upgrades the live Gemini build with:
 
-## What changed
+- premium navy UI
+- no italics
+- stronger bold typography
+- Aptos style font stack
+- attachment upload button
+- Gemini grounded web research
+- richer prospect research format
+- more personalized executive system prompt
 
-1. The backend now calls Gemini instead of Anthropic.
-2. The browser still talks only to your own `/api/chat` route.
-3. Your API key stays on the server as an environment variable.
-4. Default model is `gemini-2.5-flash`, which you can change through `GEMINI_MODEL`.
+## Environment variables
 
-## What you need
+```bash
+GEMINI_API_KEY=your_key_here
+GEMINI_MODEL=gemini-2.5-flash
+PORT=3000
+```
 
-1. A free Gemini API key from Google AI Studio.
-2. Node.js 18 or above.
+## Run locally
 
-## Local run
+```bash
+npm install
+npm start
+```
 
-1. Install Node.js 18 or above.
-2. Open this folder in terminal.
-3. Run `npm install`
-4. Create a `.env` file using `.env.example`
-5. Add your Gemini API key into `.env`
-6. Run `npm start`
-7. Open `http://localhost:3000`
+## Deploy on Render
 
-## Render deployment
+Use the same setup as your current Render service:
 
-1. Create a new Web Service on Render.
-2. Upload this folder to GitHub, then connect the repo to Render.
-3. Build command: `npm install`
-4. Start command: `npm start`
-5. Add environment variables:
-   - `GEMINI_API_KEY`
-   - `GEMINI_MODEL` = `gemini-2.5-flash`
-6. Deploy.
+- Build Command: `npm install`
+- Start Command: `npm start`
+
+Then add these environment variables in Render:
+
+- `GEMINI_API_KEY`
+- `GEMINI_MODEL`
 
 ## Notes
 
-1. If one Gemini model is rate limited or changed, replace `GEMINI_MODEL` with another supported Gemini model from Google AI Studio.
-2. Your original HTML already points to `/api/chat`, so the frontend stays simple.
+1. Research quality is much better when you provide a company name, company website, or upload a supporting file.
+2. The app now uploads files to Gemini Files API and sends them back as context in chat.
+3. Web grounding helps with live public information, but exact email and phone availability still depends on what is publicly accessible and what Gemini can verify.
+4. If you want even stronger lead intelligence later, the next step is adding a dedicated enrichment source or CRM layer.

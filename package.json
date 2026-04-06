@@ -1,17 +1,14 @@
 {
-  "name": "agent-vp-live-premium",
-  "version": "2.0.0",
-  "description": "Premium live Agent VP with Gemini grounding and attachments",
+  "name": "agent-vp-super",
+  "version": "1.0.0",
   "main": "server.js",
+  "type": "module",
+  "dependencies": {
+    "express": "^4.18.2",
+    "body-parser": "^1.20.2",
+    "node-fetch": "^3.3.2"
+  },
   "scripts": {
     "start": "node server.js"
-  },
-  "engines": {
-    "node": ">=20"
-  },
-  "dependencies": {
-    "@google/genai": "^1.28.0",
-    "express": "^4.21.2",
-    "multer": "^1.4.5-lts.2"
   }
 }

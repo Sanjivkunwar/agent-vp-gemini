@@ -107,9 +107,9 @@ app.post('/api/chat', async (req, res) => {
       contents: buildContents(messages, attachments),
       config: {
         systemInstruction: system,
-        temperature: 0.45,
+        temperature: 0.35,
         topP: 0.9,
-        maxOutputTokens: 1800,
+        maxOutputTokens: 2200,
         tools: useGrounding ? [{ googleSearch: {} }] : undefined
       }
     });

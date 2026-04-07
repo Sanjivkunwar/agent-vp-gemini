@@ -47,3 +47,10 @@ Then add these environment variables in Render:
 
 
 This recovery build preserves the premium theme and restores the microphone button.
+
+
+Level 2 intelligence update:
+- stronger system prompt
+- sharper lead scoring logic
+- more structured research output
+- slightly tuned backend response settings
